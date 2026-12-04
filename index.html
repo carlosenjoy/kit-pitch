@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit do Pitch · Multiplica SP</title>
+<meta name="description" content="Monte seu pitch de 3 minutos e gere telas de fundo para apresentar sua prática no Teams, sem slides.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: profissional e caloroso, de formador para colegas; frases curtas, sem jargão.
+   IDEA: um camarim de apresentação: o roteiro na mão e o cenário pronto atrás.
+   PICTURE: o próprio fundo gerado, grande, ao vivo, no topo da página.
+   COLOUR and TYPE: azul-marinho EFAPE dominante, vermelho institucional como acento, amarelo só na palavra-chave; Figtree.
+   LAYOUT: capa com prévia ao vivo, três passos em faixas alternadas, duas colunas no desktop e uma no celular. */
+:root{color-scheme:light dark;--bg:light-dark(#f5f6f9,#0c1220);--ink:light-dark(#13203a,#e8edf6);--soft:light-dark(#56627b,#a3aec4);--card:light-dark(#ffffff,#151e34);--line:light-dark(#e1e5ee,#26324f);--tint:light-dark(#eaeef6,#111a2e);--navy:#1c2a44;--navy2:#24365a;--red:#c8101e;--gold:#ffc43d;--ok:#1f8a52}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0;font-weight:800;letter-spacing:-.01em}
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}.wrap{max-width:1180px;margin:0 auto}
+button,input,textarea{font:inherit;font-size:16px}
+button{min-height:46px;border-radius:12px;border:0;padding:0 20px;font-weight:600;cursor:pointer;transition:transform .15s,background .15s}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{background:var(--red);color:#fff}.btn:hover{background:#a90d19}
+.btn-n{background:var(--navy);color:#fff}.btn-n:hover{background:var(--navy2)}
+.btn-o{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.btn-o:hover{border-color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:radial-gradient(1200px 600px at 85% 10%,#2b4170 0%,transparent 60%),var(--navy);color:#fff;padding-bottom:clamp(48px,7vw,96px)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;font-size:14px;color:#c9d3e6;margin-bottom:clamp(28px,4vw,48px)}
+.brand b{background:var(--red);color:#fff;border-radius:8px;padding:5px 10px;font-size:13px;letter-spacing:.02em}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,4.6vw,56px)}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#d3dcec;font-size:18px;max-width:46ch;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none}
+.cta .a1{background:var(--red);color:#fff}.cta .a2{color:#fff;border:1.5px solid #ffffff55}
+.stage{position:relative}
+.stage canvas{width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 30px 60px -20px #000a,0 0 0 1px #ffffff1f}
+.stage .live{position:absolute;left:14px;top:14px;background:#000a;color:#fff;font-size:12px;font-weight:600;border-radius:99px;padding:5px 11px;display:flex;gap:6px;align-items:center}
+.stage .live i{width:8px;height:8px;border-radius:50%;background:#3ddc84;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;color:#c9d3e6;font-size:15px}
+.facts span b{color:#fff;font-size:20px;display:block;line-height:1.1}
+@media(max-width:860px){.hgrid{grid-template-columns:1fr}.stage{order:-1}}
+</style>
+<header class="hero band"><div class="wrap">
+  <div class="brand"><b>MULTIPLICA SP</b>Língua Inglesa · Socialização final</div>
+  <div class="hgrid">
+    <div>
+      <h1>Sua prática em <em>3 minutos</em>, com cenário próprio</h1>
+      <p>Monte o pitch em cinco perguntas, gere suas telas de fundo e troque o cenário ao vivo no Teams. Sem slides, sem compartilhar tela.</p>
+      <div class="cta"><a class="a1" href="#roteiro">Começar pelo roteiro</a><a class="a2" href="#fundos">Ir para os fundos</a></div>
+      <div class="facts"><span><b>5</b>perguntas</span><span><b>3</b>telas de fundo</span><span><b>2:30–3:00</b>de fala</span></div>
+    </div>
+    <div class="stage"><span class="live"><i></i>Prévia ao vivo</span><canvas id="hero" width="1920" height="1080" aria-label="Prévia do Fundo 1"></canvas></div>
+  </div>
+</div></header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,18px)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:9px 14px;border-radius:10px}
+.nav a:hover{background:var(--tint)}
+.nav a span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;margin-right:8px}
+</style>
+<nav class="nav" aria-label="Passos"><div class="wrap"><a href="#roteiro"><span>1</span>Roteiro</a><a href="#fundos"><span>2</span>Telas de fundo</a><a href="#teams"><span>3</span>No Teams</a></div></nav>
+
+<style>
+.head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start;margin-bottom:30px}
+.num{width:56px;height:56px;border-radius:16px;background:var(--navy);color:#fff;font-weight:800;font-size:26px;display:grid;place-items:center}
+.head h2{font-size:clamp(28px,3.4vw,40px)}
+.head p{color:var(--soft);margin:10px 0 0;max-width:64ch}
+.sample{display:inline-block;font-size:13px;color:var(--soft);background:var(--tint);border-radius:8px;padding:4px 10px;margin-top:12px}
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:26px;align-items:start}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-bottom:16px}
+.qh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.q h3{font-size:20px}
+.q h3 small{display:block;font-size:13px;font-weight:600;color:var(--red);letter-spacing:.02em;margin-bottom:4px}
+.q .t{font-size:13px;font-weight:600;color:var(--soft);background:var(--tint);border-radius:99px;padding:3px 10px;white-space:nowrap}
+.q p{margin:8px 0 12px;color:var(--soft);font-size:15px}
+textarea{width:100%;min-height:104px;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg);color:var(--ink);resize:vertical;line-height:1.55}
+textarea:focus{border-color:var(--navy2);outline:none;box-shadow:0 0 0 3px #24365a33}
+.wc{font-size:13px;color:var(--soft);margin-top:6px;text-align:right}
+.side{position:sticky;top:76px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.side h3{font-size:16px;color:var(--soft);font-weight:600}
+.clock{font-size:56px;font-weight:800;line-height:1;margin:8px 0 14px;font-variant-numeric:tabular-nums}
+.track{height:12px;border-radius:99px;background:var(--tint);position:relative;overflow:hidden}
+.track .ok{position:absolute;top:0;bottom:0;left:83.3%;width:16.7%;background:#1f8a5233}
+.track i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:var(--navy);transition:width .3s,background .3s}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-top:6px}
+.verdict{font-weight:600;margin:16px 0 4px}
+.how{font-size:13px;color:var(--soft);margin:0 0 18px}
+.side .row{display:flex;flex-direction:column;gap:10px}
+.tip{border-top:1px solid var(--line);margin-top:20px;padding-top:16px;font-size:14px;color:var(--soft)}
+.tip b{color:var(--ink)}
+@media(max-width:900px){.rgrid{grid-template-columns:1fr}.side{position:static}}
+</style>
+<section id="roteiro" class="band"><div class="wrap">
+  <div class="head"><div class="num">1</div><div>
+    <h2>Responda cinco perguntas e o pitch está pronto</h2>
+    <p>Um pitch não conta tudo o que você fez: mostra a ideia central e a prova de que os estudantes aprenderam. Escreva como você fala, em frases curtas.</p>
+    <span class="sample">Exemplo fictício preenchido: Pauta 4, Station Rotation. Apague e escreva o seu.</span>
+  </div></div>
+  <div class="rgrid">
+    <div id="qs"></div>
+    <aside class="side" aria-live="polite">
+      <h3>Tempo estimado da sua fala</h3>
+      <div class="clock" id="time">0:00</div>
+      <div class="track" aria-hidden="true"><span class="ok"></span><i id="fill" style="width:0"></i></div>
+      <div class="scale"><span>0:00</span><span>2:30</span><span>3:00</span></div>
+      <p class="verdict" id="verdict"></p>
+      <p class="how">Fala a 140 palavras por minuto, mais 30 segundos das trocas de fundo.</p>
+      <div class="row"><button class="btn-n" id="copy" type="button">Copiar roteiro</button><button class="btn-o" id="clear" type="button">Começar do zero</button></div>
+      <p class="tip"><b>Passou do tempo?</b> Corte primeiro no problema. A prova nunca sai.</p>
+    </aside>
+  </div>
+</div></section>
+
+<style>
+.alt{background:var(--tint)}
+.fgrid{display:grid;grid-template-columns:380px minmax(0,1fr);gap:30px;align-items:start}
+.form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.form fieldset{border:0;padding:0;margin:0 0 18px}
+.form legend{font-weight:800;font-size:15px;color:var(--red);margin-bottom:10px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:12px}
+label small{display:block;font-weight:400;color:var(--soft);font-size:13px;line-height:1.4}
+input[type=text],input[type=url]{width:100%;min-height:46px;margin-top:6px;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--bg);color:var(--ink)}
+input[type=text]:focus,input[type=url]:focus{border-color:var(--navy2);outline:none;box-shadow:0 0 0 3px #24365a33}
+.file{display:flex;align-items:center;gap:10px;margin-top:6px;border:1.5px dashed var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.file span{font-size:14px;color:var(--soft)}
+.file b{background:var(--tint);border-radius:8px;padding:6px 10px;font-size:14px}
+.file:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.warn{display:block;background:light-dark(#fff3d1,#3a2d08);border-radius:14px;padding:14px 16px;font-size:15px;margin-top:6px}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;position:sticky;top:76px}
+.pv canvas{width:100%;height:auto;display:block;border-radius:12px;background:var(--navy)}
+.pv .when{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.pv .when p{margin:0;color:var(--soft);font-size:15px}
+.pv .when p b{color:var(--ink)}
+.msg{font-size:14px;color:var(--soft);margin:10px 2px 0;min-height:1.2em}
+@media(max-width:960px){.fgrid{grid-template-columns:1fr}.pv{position:static;order:-1}}
+</style>
+<section id="fundos" class="band alt"><div class="wrap">
+  <div class="head"><div class="num">2</div><div>
+    <h2>Gere as suas três telas de fundo</h2>
+    <p>As imagens ficam nas laterais e você no meio. O fundo muda atrás de você em cada parte da fala: abertura, cena e prova.</p>
+  </div></div>
+  <div class="fgrid">
+    <form class="form" id="form" onsubmit="return false">
+      <fieldset><legend>A sua prática</legend>
+        <label>Nome curto da prática<small>Duas a quatro palavras. Vira o título grande.</small><input type="text" id="f_titulo" maxlength="28"></label>
+        <label>Pergunta ou subtítulo<small>A pergunta que a sua aula responde.</small><input type="text" id="f_sub" maxlength="34"></label>
+        <label>Etiqueta<small>Ex.: PRÁTICA PEDAGÓGICA · 8º ANO</small><input type="text" id="f_tag" maxlength="32"></label>
+      </fieldset>
+      <fieldset><legend>Quem apresenta</legend>
+        <label>Seu nome<input type="text" id="f_nome" maxlength="40"></label>
+        <label>Escola e URE<input type="text" id="f_escola" maxlength="52"></label>
+      </fieldset>
+      <fieldset><legend>As evidências</legend>
+        <label>Foto 1 · a cena<small>A turma em ação.</small><span class="file"><b>Escolher</b><span id="n_p1">Nenhuma foto</span><input type="file" accept="image/*" id="p1"></span></label>
+        <label>Foto 2 · a cena<small>Um detalhe da atividade.</small><span class="file"><b>Escolher</b><span id="n_p2">Nenhuma foto</span><input type="file" accept="image/*" id="p2"></span></label>
+        <label>Foto 3 · a prova<small>Uma produção dos estudantes.</small><span class="file"><b>Escolher</b><span id="n_p3">Nenhuma foto</span><input type="file" accept="image/*" id="p3"></span></label>
+        <label>Palavra da prova<small>Uma palavra que resume a aprendizagem.</small><input type="text" id="f_palavra" maxlength="13"></label>
+        <label>Frase da prova<small>O dado ou a evidência, em uma linha.</small><input type="text" id="f_frase" maxlength="40"></label>
+      </fieldset>
+      <fieldset><legend>QR Code (opcional)</legend>
+        <label>Link da sua prática<small>Página, pasta, padlet ou atividade. Sem link, os fundos saem sem QR Code, e tudo bem.</small><input type="url" id="f_link" placeholder="https://"></label>
+      </fieldset>
+      <p class="warn"><b>Atenção:</b> <span>nenhum rosto de estudante pode aparecer. Use fotos de mãos, materiais e produções, ou desfoque os rostos antes.</span></p>
+    </form>
+    <div class="pv">
+      <div class="tabs" role="tablist" aria-label="Fundos">
+        <button type="button" role="tab" aria-selected="true" data-t="1">Fundo 1 · Abertura</button>
+        <button type="button" role="tab" aria-selected="false" data-t="2">Fundo 2 · A cena</button>
+        <button type="button" role="tab" aria-selected="false" data-t="3">Fundo 3 · A prova</button>
+      </div>
+      <canvas id="cv" width="1920" height="1080" aria-label="Prévia do fundo selecionado"></canvas>
+      <div class="when"><p id="when"></p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="dl" type="button">Baixar este fundo</button><button class="btn-o" id="dlall" type="button">Baixar os três</button></div></div>
+      <p class="msg" id="msg"></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--navy);color:#fff;font-weight:800;margin-bottom:14px}
+.steps h3{font-size:18px;margin-bottom:8px}
+.steps p{margin:0;color:var(--soft);font-size:15px}
+.steps p b{color:var(--ink)}
+.gold{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:22px}
+.rule{background:var(--red);color:#fff;border-radius:18px;padding:24px 26px}
+.rule h3{font-size:clamp(24px,2.6vw,32px)}
+.rule p{margin:8px 0 0;color:#ffe3e5}
+.order{background:var(--navy);color:#fff;border-radius:18px;padding:24px 26px}
+.order h3{font-size:16px;color:#c9d3e6;font-weight:600;margin-bottom:14px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:600}
+.flow span{background:#ffffff1a;border-radius:10px;padding:8px 12px}
+.flow .y{background:var(--gold);color:var(--navy)}
+.note{color:var(--soft);font-size:15px;margin-top:20px;max-width:70ch}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.steps,.gold{grid-template-columns:1fr}}
+</style>
+<section id="teams" class="band"><div class="wrap">
+  <div class="head"><div class="num">3</div><div>
+    <h2>No Teams: suba antes, troque ao vivo</h2>
+    <p>Use o Teams instalado no computador, com a mesma conta acadêmica da formação.</p>
+  </div></div>
+  <ol class="steps">
+    <li><h3>Suba os fundos antes</h3><p>Calendário, ícone da câmera (<b>Reunir agora</b>), <b>Iniciar a reunião</b>. Na tela de entrada: <b>Filtros de tela de fundo</b>, <b>Adicionar nova</b>. Depois, <b>Cancelar</b>: eles ficam salvos.</p></li>
+    <li><h3>Entre com o fundo de sempre</h3><p>A troca é a surpresa: o cenário muda quando chamarem você.</p></li>
+    <li><h3>Troque ao vivo</h3><p>Setinha ao lado de <b>Câmera</b>, <b>Mais efeitos e configurações de vídeo</b>, desça até o final, clique no fundo e em <b>Aplicar</b>.</p></li>
+    <li><h3>Ensaie uma vez</h3><p>Uma reunião aberta pelo Calendário não chama ninguém. Grave o ensaio e assista.</p></li>
+  </ol>
+  <div class="gold">
+    <div class="rule"><h3>Sempre Aplicar.</h3><p>Visualizar só você vê. Os colegas só enxergam a troca depois do Aplicar.</p></div>
+    <div class="order"><h3>A ordem do cenário</h3><div class="flow"><span>Fundo de sempre</span>→<span class="y">1 Abertura</span>→<span class="y">2 A cena</span>→<span class="y">3 A prova</span>→<span>Fundo de sempre</span></div></div>
+  </div>
+  <p class="note">Na sua tela o texto aparece espelhado; os colegas veem certo. Fique no centro da câmera: as laterais são do cenário. Os fundos novos aparecem no final da lista do Teams.</p>
+</div></section>
+
+<style>
+.foot{background:var(--navy);color:#c9d3e6;font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 30px}
+.foot b{color:#fff}
+</style>
+<footer class="foot band" style="padding-block:34px"><div class="wrap">
+  <span><b>Uma sugestão do formador Prof. Carlos Augusto Souza</b> · Programa Multiplica SP · Língua Inglesa</span>
+  <span>Use, adapte e deixe com a sua cara.</span>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script>
+{
+const Q=[
+ {k:'gancho',n:'O gancho',t:'0:00 a 0:30',h:'Quem é você e qual é a sua ideia em uma frase?',g:'Nome, escola e a sua headline: o que mudou na sala.',ex:'Boa noite, gente! Sou a Ana, da E.E. Exemplo, professora de inglês. No 8º ano, eu desliguei a aula expositiva por um dia e espalhei o inglês pela sala inteira, em estações.'},
+ {k:'problema',n:'O problema',t:'0:30 a 1:00',h:'Por que você fez isso?',g:'O que não estava funcionando e qual pauta do Multiplica inspirou a mudança.',ex:'A turma travava na hora de falar. Na Pauta 4, Station Rotation, vi que dava para dividir a aula em pequenos desafios, e cada grupo andar no seu ritmo.'},
+ {k:'solucao',n:'A solução',t:'1:00 a 1:50',h:'O que os estudantes fizeram?',g:'Conte a cena, não a lista de materiais. O que você fez antes, e o que eles fizeram sozinhos.',ex:'Montei quatro estações: vocabulário, áudio no celular, leitura e uma de fala, comigo. A cada 10 minutos, os grupos giravam. Na estação de fala, quem nunca abria a boca resolveu arriscar.'},
+ {k:'prova',n:'A prova',t:'1:50 a 2:30',h:'Como você sabe que eles aprenderam?',g:'Uma evidência só, a mais forte: um dado, uma produção ou uma fala de estudante.',ex:'Resultado: 22 de 28 estudantes completaram as quatro estações, e na estação de fala todos disseram pelo menos três frases em inglês. Essa é a minha palavra: participação.'},
+ {k:'chamada',n:'A chamada',t:'2:30 a 3:00',h:'O que você aprendeu e o que convida os colegas a fazer?',g:'A intenção da aula, onde ela levou, e um convite que um colega consiga fazer amanhã.',ex:'O que eu aprendi? Que quando a intenção está clara, a sala pode se mexer sem virar bagunça. Fica o convite: escolham uma aula e espalhem por quatro cantos. Obrigada!'}
+];
+const F={titulo:'Inglês em Estações',sub:'Todo mundo fala?',nome:'Profa. Ana (exemplo)',escola:'E.E. Exemplo · URE Exemplo',tag:'PRÁTICA PEDAGÓGICA · 8º ANO',link:'',palavra:'PARTICIPAÇÃO',frase:'22 de 28 completaram as 4 estações'};
+const WHEN={1:'<b>Abertura.</b> Aplique quando chamarem seu nome.',2:'<b>A cena.</b> Aplique quando contar como foi a aula.',3:'<b>A prova.</b> Aplique quando mostrar a evidência.'};
+const store={get(k){try{return localStorage.getItem('kitpitch_'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('kitpitch_'+k,v)}catch(e){}}};
+const $=id=>document.getElementById(id);
+$('qs').innerHTML=Q.map((q,i)=>`<div class="q"><div class="qh"><h3><small>${i+1} · ${q.n.toUpperCase()}</small>${q.h}</h3><span class="t">${q.t}</span></div><p>${q.g}</p><textarea id="q_${q.k}" aria-label="${q.n}: ${q.h}"></textarea><div class="wc" id="wc_${q.k}"></div></div>`).join('');
+const words=s=>s.trim()?s.trim().split(/\s+/).length:0;
+function meter(){let tot=0;for(const q of Q){const w=words($('q_'+q.k).value);tot+=w;$('wc_'+q.k).textContent=w?w+' palavras · cerca de '+Math.round(w/140*60)+' s':'';}
+ const sec=tot?Math.round(tot/140*60)+30:0;const m=Math.floor(sec/60),s=sec%60;$('time').textContent=m+':'+String(s).padStart(2,'0');
+ const f=$('fill');f.style.width=Math.min(100,sec/180*100)+'%';f.style.background=sec>180?'var(--red)':sec>=150?'var(--ok)':'var(--navy)';
+ $('verdict').textContent=!tot?'Comece pelo gancho.':sec<150?'Ainda cabe mais um detalhe.':sec<=180?'No ponto: entre 2:30 e 3:00.':'Passou de 3 minutos. Hora de enxugar.';}
+for(const q of Q){const el=$('q_'+q.k);const v=store.get(q.k);el.value=v!==null?v:q.ex;el.addEventListener('input',()=>{store.set(q.k,el.value);meter();});}
+meter();
+$('copy').addEventListener('click',async()=>{const txt=Q.map((q,i)=>`${i+1}. ${q.n.toUpperCase()} (${q.t})\n${$('q_'+q.k).value}`).join('\n\n');try{await navigator.clipboard.writeText(txt);$('copy').textContent='Copiado!';setTimeout(()=>$('copy').textContent='Copiar roteiro',1800);}catch(e){$('verdict').textContent='Não deu para copiar aqui: selecione o texto e copie.';}});
+$('clear').addEventListener('click',()=>{for(const q of Q){$('q_'+q.k).value='';store.set(q.k,'');}meter();$('q_gancho').focus();});
+
+const base=document.createElement('canvas');base.width=1920;base.height=1080;base.complete=true;base.naturalWidth=1920;
+{const c=base.getContext('2d');const g=c.createRadialGradient(960,520,80,960,540,1150);g.addColorStop(0,'#26395c');g.addColorStop(1,'#18243c');c.fillStyle=g;c.fillRect(0,0,1920,1080);
+ const fr=(x,y,w,h,r,col,lw)=>{c.lineWidth=lw;c.strokeStyle=col;c.beginPath();c.roundRect?c.roundRect(x,y,w,h,r):c.rect(x,y,w,h);c.stroke();};
+ const sq=(x,y,w,h,col)=>{c.fillStyle=col;c.beginPath();c.roundRect?c.roundRect(x,y,w,h,18):c.rect(x,y,w,h);c.fill();};
+ fr(133,-120,512,315,110,'#c9ccd3',7);sq(326,147,107,105,'#c9ccd3');
+ fr(-120,766,298,257,80,'#c00d17',5);sq(155,875,50,48,'#e9ebef');
+ fr(1549,713,269,255,80,'#c9ccd3',6);sq(1658,686,50,48,'#c00d17');
+ c.strokeStyle='#fff';c.lineCap='round';c.lineWidth=7;
+ c.beginPath();c.moveTo(1478,74);c.quadraticCurveTo(1490,118,1536,128);c.stroke();
+ c.beginPath();c.moveTo(1440,118);c.quadraticCurveTo(1480,146,1536,148);c.stroke();
+ c.beginPath();c.moveTo(1412,154);c.quadraticCurveTo(1470,166,1536,168);c.stroke();
+ c.beginPath();c.moveTo(1408,188);c.lineTo(1536,188);c.stroke();
+ c.fillStyle='#fff';c.font='600 19px Arial, sans-serif';c.textBaseline='middle';
+ c.fillText('ESCOLA DE FORMAÇÃO',1548,136);c.fillText('DOS PROFISSIONAIS DA EDUCAÇÃO',1548,162);c.fillText('PAULO RENATO COSTA SOUZA',1548,188);}
+const photos={};
+const fields=['titulo','sub','nome','escola','tag','link','palavra','frase'];
+for(const k of fields){const el=$('f_'+k);const v=store.get('f_'+k);el.value=v!==null?v:F[k];el.addEventListener('input',()=>{store.set('f_'+k,el.value);draw();});}
+for(const id of ['p1','p2','p3'])$(id).addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;$('n_'+id).textContent=f.name;const img=new Image();img.onload=()=>{photos[id]=img;draw();};img.src=URL.createObjectURL(f);});
+const NAVY='#1c2a44',RED='#c8101e',GOLD='#ffc43d',W='#ffffff';
+const font=(w,s)=>`${w} ${s}px Figtree, system-ui, sans-serif`;
+const v=k=>($('f_'+k).value||'').trim();
+function rr(c,x,y,w,h,r){c.beginPath();if(c.roundRect)c.roundRect(x,y,w,h,r);else c.rect(x,y,w,h);}
+function tag(c,x,y,t,size=34){c.font=font(800,size);const w=c.measureText(t).width;c.fillStyle=RED;rr(c,x,y,w+40,size+26,14);c.fill();c.fillStyle=W;c.textBaseline='top';c.fillText(t,x+20,y+13);}
+function fit(c,t,w,maxS,weight=800){let s=maxS;do{c.font=font(weight,s);if(c.measureText(t).width<=w)break;s-=2;}while(s>24);return s;}
+function wrap(c,t,maxW){const out=[];let line='';for(const w of t.split(' ')){const tr=line?line+' '+w:w;if(c.measureText(tr).width>maxW&&line){out.push(line);line=w;}else line=tr;}if(line)out.push(line);return out;}
+function qr(c,x,y,s,label){const link=v('link');if(!link||typeof qrcode!=='function')return;c.fillStyle=W;rr(c,x,y,s+40,s+(label?110:40),22);c.fill();
+ try{const q=qrcode(0,'M');q.addData(link);q.make();const n=q.getModuleCount(),m=s/n;c.fillStyle=NAVY;for(let r=0;r<n;r++)for(let k=0;k<n;k++)if(q.isDark(r,k))c.fillRect(Math.floor(x+20+k*m),Math.floor(y+20+r*m),Math.ceil(m),Math.ceil(m));}catch(e){}
+ if(label){c.fillStyle=NAVY;c.textAlign='center';c.font=font(800,30);c.fillText(label[0],x+20+s/2,y+s+40);c.font=font(400,26);c.fillText(label[1],x+20+s/2,y+s+76);c.textAlign='left';}}
+function card(c,img,x,y,w,h,rot,cap){c.save();c.translate(x+w/2,y+h/2);c.rotate(rot*Math.PI/180);
+ c.shadowColor='#0009';c.shadowBlur=26;c.shadowOffsetY=12;c.fillStyle=W;c.fillRect(-w/2-8,-h/2-8,w+16,h+(cap?76:16));c.shadowColor='transparent';
+ if(img){const r=Math.max(w/img.width,h/img.height),iw=img.width*r,ih=img.height*r;c.save();c.beginPath();c.rect(-w/2,-h/2,w,h);c.clip();c.drawImage(img,-iw/2,-ih/2,iw,ih);c.restore();}
+ else{c.fillStyle='#e6eaf2';c.fillRect(-w/2,-h/2,w,h);c.fillStyle='#8a95ab';c.font=font(600,28);c.textAlign='center';c.textBaseline='middle';c.fillText('Sua foto aqui',0,0);}
+ if(cap){c.fillStyle=NAVY;c.font=font(600,28);c.textAlign='center';c.textBaseline='middle';c.fillText(cap,0,h/2+30);}c.restore();c.textAlign='left';c.textBaseline='top';}
+function paint(c,i){c.drawImage(base,0,0,1920,1080);c.textBaseline='top';
+ if(i===1){if(v('tag'))tag(c,90,300,v('tag').toUpperCase());
+  c.font=font(800,100);let y=390;for(const l of wrap(c,v('titulo')||'Sua prática',620).slice(0,2)){fit(c,l,640,100);c.fillStyle=W;c.fillText(l,90,y);y+=110;}
+  if(v('sub')){fit(c,v('sub'),640,54,600);c.fillStyle=GOLD;c.fillText(v('sub'),92,y+12);y+=80;}
+  c.font=font(500,34);c.fillStyle=W;c.fillText(v('nome'),92,y+14);c.font=font(400,28);c.fillStyle='#c8d2e1';c.fillText(v('escola'),92,y+58);
+  qr(c,1460,300,330,['Aponte o celular','e entre na aula']);}
+ if(i===2){tag(c,90,250,'A CENA');card(c,photos.p1,90,340,330,480,3,'Em ação');card(c,photos.p2,1440,260,330,480,-3,'De perto');qr(c,1620,850,150);}
+ if(i===3){tag(c,90,250,'A PROVA');const pw=v('palavra').toUpperCase()||'PALAVRA';const ps=fit(c,pw,640,120);c.fillStyle=GOLD;c.fillText(pw,90,360+(120-ps));
+  if(v('frase')){c.font=font(600,40);c.fillStyle=W;let yy=520;for(const l of wrap(c,v('frase'),640).slice(0,2)){c.fillText(l,95,yy);yy+=54;}}
+  card(c,photos.p3,1440,250,330,500,-2,'A produção');qr(c,1620,850,150);}}
+let cur=1;
+function draw(){if(!base.complete||!base.naturalWidth)return;paint($('hero').getContext('2d'),1);paint($('cv').getContext('2d'),cur);$('when').innerHTML=WHEN[cur];}
+for(const b of document.querySelectorAll('.tabs button'))b.addEventListener('click',()=>{cur=+b.dataset.t;for(const o of document.querySelectorAll('.tabs button'))o.setAttribute('aria-selected',o===b);draw();});
+const ready=()=>{if(document.fonts&&document.fonts.load)Promise.all([800,600,500,400].map(w=>document.fonts.load(font(w,40)))).then(draw,draw);else draw();};
+ready();
+window.addEventListener('load',()=>setTimeout(draw,300));
+
+let downloads=null;
+if(window.claude&&window.claude.use)window.claude.use('downloads').then(d=>{downloads=d;},()=>{});
+const msg=$('msg');
+function blobOf(i){return new Promise(res=>{const cv=document.createElement('canvas');cv.width=1920;cv.height=1080;paint(cv.getContext('2d'),i);cv.toBlob(res,'image/png');});}
+const nameOf=i=>`Fundo_${i}_${['','Abertura','A_Cena','A_Prova'][i]}.png`;
+async function save(i){const blob=await blobOf(i);
+ if(downloads){try{await downloads.save({filename:nameOf(i),data:blob});return true;}catch(e){if(e&&e.code==='declined')return false;}}
+ try{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nameOf(i);document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);return true;}catch(e){return false;}}
+$('dl').addEventListener('click',async()=>{msg.textContent=(await save(cur))?`${nameOf(cur)} baixado. Guarde os três na mesma pasta.`:'Não deu para baixar: clique com o botão direito na imagem e escolha "Salvar imagem como".';});
+$('dlall').addEventListener('click',async()=>{let ok=0;for(const i of [1,2,3]){if(await save(i))ok++;await new Promise(r=>setTimeout(r,500));}msg.textContent=ok===3?'Os três fundos foram baixados.':'Algum download não saiu: baixe um por vez.';});
+}
+</script>
+</body>
+</html>
